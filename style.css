@@ -1,0 +1,80 @@
+/* Page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #3cb731af;
+}
+
+/* Main restaurant title */
+#restaurant-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Navigation styling */
+/* nav ul {
+    list-style-type: none;
+    padding: 20px;
+}
+
+nav li {
+    margin: 5px 0;
+    display:inline;
+    padding-left: 50px;
+}
+
+/* Links inside navigation 
+nav a {
+    text-decoration: none;
+    color:rgb(61, 58, 58);
+    
+} */
+
+/* Section headings */
+h3 {
+    margin-top: 30px;
+}
+
+/* Tables for menu */
+table {
+    border: 2px solid black;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+/* Table cells */
+table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Table headers */
+table th {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Desserts list */
+ul li {
+    margin: 5px 0;
+}
+
+/* Paragraph after headings (combinator example) */
+h1 + p {
+    margin-bottom: 20px;
+}
+/* INDEX.HTML STYLES */
+.popular_items{
+    list-style-type: lower-roman;
+   
+}
+
+/* menu.html styles */
+.dessert{
+    list-style-type: disc;
+    list-style-position: inside;
+}
+.list_position{
+    list-style-position: inside;
+    list-style-type: square;
+}
